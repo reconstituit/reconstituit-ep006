@@ -45,7 +45,7 @@ def schema1(c,t,d,T): _schema(c,t,0,T)
 def schema2(c,t,d,T): _schema(c,t,1,T)
 def schema3(c,t,d,T): _schema(c,t,2,T); cota(c,820,810,1640,810,"5 KM",t-.9,-26,150)
 def viteza(c,t,d,T):
-    _bg(c,t); q=at(T,"e6f02","patruzeci",2.4); s=450*eo(pr(t,q,d-q-.3)); m=int(s//60); text(c,f"{m:02d}:{int(s%60):02d}",W/2,600,430,INK,eo(t/.2),B,"c",10); text(c,"la 40 km/h",W/2,740,100,ORG,eo(pr(t,q-.2,.3)),SB,"c",3); rect(c,260,850,1400,18,(.2,.24,.3),1); rect(c,260,850,1400*s/450,18,ORG,1); nota(c,"calcul: 5 km la 40 km/h; viteza reală nu e cunoscută",t,.4)
+    _bg(c,t); q=at(T,"e6f02","40",2.4); s=450*eo(pr(t,q,d-q-.3)); m=int(s//60); text(c,f"{m:02d}:{int(s%60):02d}",W/2,600,430,INK,eo(t/.2),B,"c",10); text(c,"la 40 km/h",W/2,740,100,ORG,eo(pr(t,q-.2,.3)),SB,"c",3); rect(c,260,850,1400,18,(.2,.24,.3),1); rect(c,260,850,1400*s/450,18,ORG,1); nota(c,"calcul: 5 km la 40 km/h; viteza reală nu e cunoscută",t,.4)
 def aventurier(c,t,d,T): text(c,"„COMPORTAMENT",W/2,500,200,INK,eo(pr(t,.6,.3)),B,"c",4); text(c,"AVENTURIER”",W/2,710,240,ORG,eo(pr(t,.9,.3)),B,"c",5)
 def fugari(c,t,d,T):
     _bg(c,t); q=at(T,"e6g08","aproape",5.); 

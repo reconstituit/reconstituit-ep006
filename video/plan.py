@@ -102,7 +102,7 @@ PAUSE={P+k:round(v*1.06,2) for k,v in dict(c06b=.9,c08b=1.0,d05b=1.1,e02b=1.0,e0
 DIALOG={"e6g01","e6g02","e6g03","e6g04","e6g05","e6g05b","e6g05c"}
 def lab(k,kind,id_): return {} if k in("T","Z") or kind=="g" else {"lab":"DIALOG RECONSTITUIT" if k in DIALOG else "RECONSTITUIRE"}
 def D(k,i,**o): S[P+k][i][3].update(o)
-D("a01",0,date="15 IULIE 1988 · SPRE UNGARIA"); D("b09",0,date="28 MAI 1988"); D("e01",0,date="15 IULIE 1988"); D("g06",0,date="27 IULIE 1988"); D("h06",0,date="AZI")
+D("a01",0,date="15 IULIE 1988 · SPRE UNGARIA"); D("b09",0,date="28 MAI 1988"); D("e01",0,date="15 IULIE 1988"); D("g06",0,date="27 IULIE 1988"); D("h06",0,date="2026")
 BG=dict(negru="",oradea="",an84="b05_scaun",doi_din_trei="c01_fasie",latime="",doispe="",gloante="c12_noapte",zile48="d01_lumina",slaba="d03_raft",schema1="",schema2="",schema3="",viteza="",aventurier="g07_stilou",fugari="",fugari2="",arest="g10_chipiuri",cincispe="",ani38="b01_sala",end2="h07_jenti")
 A=lambda k:P+k
 MUZICA=[("heist",A("a01"),-.2,"T",4.4,.05,3.,1),("vault_run",A("c03"),-.2,A("c08"),3.0,1.5,2.5,0),("memory_piano",A("c13"),0,A("c14"),2.6,2.,3.,-1),("heist",A("d04"),-.2,A("d07"),1.6,1.,2.,0),("vault_run",A("e02"),-.2,A("e05"),1.0,1.,.8,0),("heist",A("e09"),-.2,A("f05"),1.4,.8,2.,1),("vault_run",A("f07"),-.1,A("f09"),2.4,.3,2.6,1),("memory_piano",A("h03"),0,"END",0,2.5,4.5,0)]

@@ -49,6 +49,13 @@
   "misca": "foaia iese din dosar"
  },
  {
+  "id": "e6b01b",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "A fost publicat abia în iulie, două mii douăzeci și șase, după treizeci și opt de ani în arhivă.",
+  "misca": "imagine: b01_sala"
+ },
+ {
   "id": "e6b02",
   "cap": "Omul fără nume",
   "cine": "N",
@@ -147,6 +154,13 @@
   "misca": "cota roșie: 12 cm"
  },
  {
+  "id": "e6c06b",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Iar roata de tren are o margine pe interior. Ea ține trenul pe linie. Dacia n-are așa ceva.",
+  "misca": "imagine: c06_margine"
+ },
+ {
   "id": "e6c07",
   "cap": "Doisprezece centimetri",
   "cine": "N",
@@ -159,6 +173,13 @@
   "cine": "N",
   "text": "Face rost de patru jenți. Le taie și le modifică, până calcă exact pe șină.",
   "misca": "scântei; 3D: roata de drum lângă cea de șină"
+ },
+ {
+  "id": "e6c08b",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "N-am găsit nicio fotografie cu ele. Le-am refăcut noi, după măsurile mașinii și ale șinei.",
+  "misca": "imagine: c08_masuri"
  },
  {
   "id": "e6c09",
@@ -238,6 +259,13 @@
   "misca": "harta: 5 km"
  },
  {
+  "id": "e6d05b",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Dacă greșește locul, ajunge în gară. Dacă greșește ora, ajunge sub tren.",
+  "misca": "imagine: d05_gara"
+ },
+ {
   "id": "e6d06",
   "cap": "Patruzeci și opt de zile",
   "cine": "N",
@@ -264,6 +292,13 @@
   "cine": "N",
   "text": "Înăuntru sunt el, soția și fata. Și patru jenți ciudate.",
   "misca": "siluete; jenți învelite într-o pătură"
+ },
+ {
+  "id": "e6e02b",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Nu știm ce le-a spus. Nu știm nici dacă fata înțelegea unde merg.",
+  "misca": "imagine: e02_fata"
  },
  {
   "id": "e6e03",
@@ -308,11 +343,25 @@
   "misca": "3D: trenul se depărtează; greieri"
  },
  {
+  "id": "e6e08b",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Acum, aproape o tonă de mașină trebuie așezată pe două fâșii de oțel mai înguste decât o palmă.",
+  "misca": "imagine: e08_sina"
+ },
+ {
   "id": "e6e09",
   "cap": "Trecerea de nivel",
   "cine": "N",
   "text": "Raportul spune scurt: prin câteva manevre, a așezat mașina pe șine.",
   "misca": "3D: Dacia ajunge pe linie"
+ },
+ {
+  "id": "e6e09b",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Cum anume, pe întuneric, cu familia lângă el, n-am aflat.",
+  "misca": "imagine: e09_pietre"
  },
  {
   "id": "e6e10",
@@ -343,6 +392,13 @@
   "misca": "cronometru"
  },
  {
+  "id": "e6f02b",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Cât două cântece la radio.",
+  "misca": "imagine: f02_radio"
+ },
+ {
   "id": "e6f03",
   "cap": "Cinci kilometri",
   "cine": "N",
@@ -355,6 +411,13 @@
   "cine": "N",
   "text": "Pe laterale, cauciuc. În față, doar parbrizul.",
   "misca": "3D: roata; parbrizul"
+ },
+ {
+  "id": "e6f04b",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Iar dacă se oprește motorul, rămân acolo. Pe linie, la vederea tuturor.",
+  "misca": "imagine: f04_contact"
  },
  {
   "id": "e6f05",
@@ -427,6 +490,20 @@
   "misca": "scrumiera; fumul se oprește"
  },
  {
+  "id": "e6g05b",
+  "cap": "Raportul",
+  "cine": "S",
+  "text": "A, cu trenul.",
+  "misca": "imagine: g05_sef"
+ },
+ {
+  "id": "e6g05c",
+  "cap": "Raportul",
+  "cine": "T",
+  "text": "Nu, să trăiți. Cu Dacia.",
+  "misca": "imagine: g05_ofiter"
+ },
+ {
   "id": "e6g06",
   "cap": "Raportul",
   "cine": "N",
@@ -455,6 +532,13 @@
   "misca": "foaia se întoarce, e goală"
  },
  {
+  "id": "e6g09b",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Răspunsul stătea la coadă, în fiecare dimineață, la orice alimentară.",
+  "misca": "imagine: g09_coada"
+ },
+ {
   "id": "e6g10",
   "cap": "Raportul",
   "cine": "N",
@@ -474,6 +558,13 @@
   "cine": "N",
   "text": "În cincisprezece zile, lângă calea ferată trebuia să apară un post permanent. Iar grănicerii primesc o temă: cum oprești o mașină care vine pe șine, la orice ieșire din țară.",
   "misca": "bariera; un creion pe o schiță"
+ },
+ {
+  "id": "e6g12b",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Te aperi așa doar de o idee bună.",
+  "misca": "imagine: g12_cale"
  },
  {
   "id": "e6g13",
@@ -507,7 +598,7 @@
   "id": "e6h04",
   "cap": "Aceeași șină",
   "cine": "N",
-  "text": "Raportul a stat ascuns treizeci și opt de ani. Numele lui e ascuns și acum.",
+  "text": "Raportul nu mai e secret. Numele lui, da.",
   "misca": "banda neagră"
  },
  {

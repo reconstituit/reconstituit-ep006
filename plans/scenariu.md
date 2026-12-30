@@ -17,6 +17,8 @@
 ## Omul fără nume
 - `e6b01` Povestea o știm dintr-un raport al Securității. Sus, pe prima pagină, scrie: strict secret.
   _foaia iese din dosar_
+- `e6b01b` A fost publicat abia în iulie, două mii douăzeci și șase, după treizeci și opt de ani în arhivă.
+  _imagine: b01_sala_
 - `e6b02` Numele omului e acoperit cu negru. Așa că nu-l știm nici noi.
   _o bandă neagră acoperă un rând_
 - `e6b03` Știm că are patruzeci și patru de ani. E din Oradea și muncește la cooperativa din Borș, un sat lipit de graniță.
@@ -47,10 +49,14 @@
   _3D: osia pe șine, cotele_
 - `e6c06` Lipsesc doisprezece centimetri.
   _cota roșie: 12 cm_
+- `e6c06b` Iar roata de tren are o margine pe interior. Ea ține trenul pe linie. Dacia n-are așa ceva.
+  _imagine: c06_margine_
 - `e6c07` Cu roțile ei, mașina ar cădea de pe șină.
   _3D: osia alunecă, o roată cade_
 - `e6c08` Face rost de patru jenți. Le taie și le modifică, până calcă exact pe șină.
   _scântei; 3D: roata de drum lângă cea de șină_
+- `e6c08b` N-am găsit nicio fotografie cu ele. Le-am refăcut noi, după măsurile mașinii și ale șinei.
+  _imagine: c08_masuri_
 - `e6c09` A doua piedică e zgomotul. Noaptea, metalul pe metal se aude de departe.
   _3D: roata pe șină, aproape_
 - `e6c10` Pune pe fiecare jantă o bandă de cauciuc. Mașina prinde mai bine. Și tace.
@@ -75,6 +81,8 @@
   _harta: gara, trecerea, granița_
 - `e6d05` După gară. După control. De acolo mai sunt cinci kilometri.
   _harta: 5 km_
+- `e6d05b` Dacă greșește locul, ajunge în gară. Dacă greșește ora, ajunge sub tren.
+  _imagine: d05_gara_
 - `e6d06` Și mai trebuie aflat când. Noaptea, imediat după un tren.
   _ceasul; 3D: luminile din spate ale trenului_
 - `e6d07` Fiindcă nimeni nu așteaptă două.
@@ -85,6 +93,8 @@
   _poarta se deschide_
 - `e6e02` Înăuntru sunt el, soția și fata. Și patru jenți ciudate.
   _siluete; jenți învelite într-o pătură_
+- `e6e02b` Nu știm ce le-a spus. Nu știm nici dacă fata înțelegea unde merg.
+  _imagine: e02_fata_
 - `e6e03` Ajung la trecere. El stinge farurile.
   _3D: mașina vine pe drumul de țară; farurile se sting_
 - `e6e04` Patru roți de schimbat. Pe întuneric. Fără să scape o cheie.
@@ -97,8 +107,12 @@
   _3D: trenul, Dacia în prim-plan_
 - `e6e08` Îl lasă să se ducă.
   _3D: trenul se depărtează; greieri_
+- `e6e08b` Acum, aproape o tonă de mașină trebuie așezată pe două fâșii de oțel mai înguste decât o palmă.
+  _imagine: e08_sina_
 - `e6e09` Raportul spune scurt: prin câteva manevre, a așezat mașina pe șine.
   _3D: Dacia ajunge pe linie_
+- `e6e09b` Cum anume, pe întuneric, cu familia lângă el, n-am aflat.
+  _imagine: e09_pietre_
 - `e6e10` Din clipa asta nu mai poate întoarce. Nu mai poate vira.
   _volanul, mâini care îi dau drumul_
 - `e6e11` Un tren n-are nevoie de volan. Nici Dacia asta.
@@ -109,10 +123,14 @@
   _3D: văzut din mașină_
 - `e6f02` Nu știm cu ce viteză a mers. Cu patruzeci la oră, ar fi șapte minute și jumătate.
   _cronometru_
+- `e6f02b` Cât două cântece la radio.
+  _imagine: f02_radio_
 - `e6f03` Șapte minute și jumătate în care nu te poți ascunde nicăieri.
   _3D: de sus, o lumină mică în câmp_
 - `e6f04` Pe laterale, cauciuc. În față, doar parbrizul.
   _3D: roata; parbrizul_
+- `e6f04b` Iar dacă se oprește motorul, rămân acolo. Pe linie, la vederea tuturor.
+  _imagine: f04_contact_
 - `e6f05` Pentru grăniceri, trenul a trecut deja. Până la următorul, linia ar trebui să tacă.
   _grăniceri din spate, foișorul_
 - `e6f06` Poate că au auzit ceva. Nu era tren. Nu era căruță.
@@ -135,6 +153,10 @@
   _harta de pe perete_
 - `e6g05` Pe calea ferată.
   _scrumiera; fumul se oprește_
+- `e6g05b` A, cu trenul.
+  _imagine: g05_sef_
+- `e6g05c` Nu, să trăiți. Cu Dacia.
+  _imagine: g05_ofiter_
 - `e6g06` Douăsprezece zile mai târziu, raportul ajunge la București.
   _servieta, trenul de zi_
 - `e6g07` Colonelul care îl semnează are o explicație. Omul ar fi avut un comportament aventurier. Și era supărat că pierduse funcția.
@@ -143,12 +165,16 @@
   _grafic: 219, 2.898_
 - `e6g09` Raportul nu întreabă de ce.
   _foaia se întoarce, e goală_
+- `e6g09b` Răspunsul stătea la coadă, în fiecare dimineață, la orice alimentară.
+  _imagine: g09_coada_
 - `e6g10` Vin însă pedepsele. Patru oameni de la Securitate și Miliție primesc câte cinci zile de arest.
   _patru chipiuri pe o masă_
 - `e6g11` Arest, dar cu îndeplinirea serviciului. Adică pedepsiți, și tot la muncă.
   _un chipiu ridicat de pe masă_
 - `e6g12` În cincisprezece zile, lângă calea ferată trebuia să apară un post permanent. Iar grănicerii primesc o temă: cum oprești o mașină care vine pe șine, la orice ieșire din țară.
   _bariera; un creion pe o schiță_
+- `e6g12b` Te aperi așa doar de o idee bună.
+  _imagine: g12_cale_
 - `e6g13` Toate astea, pentru o singură Dacie.
   _3D: Dacia întreagă_
 
@@ -159,7 +185,7 @@
   _lumini străine la orizont_
 - `e6h03` Despre el, n-am găsit nimic. Nici că s-a întors, nici că a rămas.
   _dosarul se închide_
-- `e6h04` Raportul a stat ascuns treizeci și opt de ani. Numele lui e ascuns și acum.
+- `e6h04` Raportul nu mai e secret. Numele lui, da.
   _banda neagră_
 - `e6h05` Poate fata de pe bancheta din spate se uită la filmul ăsta.
   _geamul pe jumătate acoperit, o mână mică_

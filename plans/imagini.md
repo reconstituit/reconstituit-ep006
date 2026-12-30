@@ -50,3 +50,17 @@
 - `h05_geam`: A child's hand flat on a car window at night, the lower half of the glass covered by black rubber, moonlight above
 - `h06_liber`: A modern open motorway border crossing without barriers on a bright day, cars passing freely, empty booths
 - `h07_jenti`: Four rusty modified steel rims leaning against a plank wall in morning sunlight, grass growing around them
+- `b01_sala`: Reading room of a state archive in the present day, a researcher from behind at a long table with one open cardboard folder, tall shelves, soft daylight.
+- `c06_margine`: Macro of a railway wagon wheel resting on a rail at night, the inner flange of the wheel clearly visible against the rail head, moonlight on polished steel.
+- `c08_masuri`: A steel car wheel rim lying on a wooden workbench beside a folding ruler, a caliper and a piece of chalk, warm lamp, nobody.
+- `d05_gara`: A small Central European border railway station at night seen from a dark maize field, one platform lamp, a stopped passenger train, two tiny uniformed silhouettes far away.
+- `e02_fata`: Teenage girl seen strictly from behind on the back seat of an old car at night, head turned to the side window, dark fields outside, face not visible.
+- `e08_sina`: A man's open palm laid across the head of a railway rail at night to compare the width, moonlight, wooden sleepers and ballast below.
+- `e09_pietre`: Close-up of an old wooden plank level crossing over a single railway track at night, fresh tyre marks in the dust and displaced ballast stones, moonlight.
+- `f02_radio`: Dashboard of an old 1970s saloon car at night, the push-button radio switched off and dark, faint instrument glow, no text.
+- `f04_contact`: Close-up of a car key in the ignition of an old saloon car at night, a hand resting beside it, faint green dashboard light.
+- `g05_sef`: Heavy silhouette of a seated man from behind holding a black telephone receiver in a dark office, tall window with blinds, night city lights.
+- `g05_ofiter`: Young duty officer in a 1980s dark green uniform seen from behind standing stiffly at a desk with a telephone receiver at his ear, single lamp, no insignia readable.
+- `g09_coada`: A long queue of people in worn coats seen from behind in front of a closed grocery shop at dawn, empty string bags in their hands, cold blue light.
+- `g12_cale`: A pencil technical sketch of a barrier device over railway tracks on graph paper, ruler and pencil on it, lines blurred, desk lamp.
+- `h04_nume`: Macro of a typed archive page, a thick black censor bar across the middle, a fingertip stopping just next to it, soft daylight.

@@ -16,6 +16,9 @@ Sursa de bază: raportul „Strict secret” nr. 0050.053 din 27 iulie 1988, Dir
 ## Calcule proprii (se spune „am calculat”)
 - Ecartament 1.435 mm; ecartamentul roților la Dacia 1310: ~1.312 mm → ~12 cm lipsă, câte 6 pe fiecare parte. De verificat în cartea tehnică.
 - 5 km la 40 km/h = 7 minute și jumătate. Viteza reală nu e cunoscută.
+- Dacia 1310 berlină: 4.340 x 1.636 x 1.430 mm, ampatament 2.440, ecartament 1.312 față/spate, 920 kg (auto-data.net, automoli, cararac: identic) → lipsa față de 1.435 este de 12,3 cm.
+## Dincolo de graniță (vara lui 1988)
+- Oficialii maghiari vorbeau de ~15.000 de fugari din România; Ungaria întorcea cam un sfert dintre ei (Jurnalul Național, „problema fugarilor transilvăneni”, după presa vremii). În ianuarie 1988 au fost cazuri de expulzare (buletinul comitetului pentru refugiați, Budapesta). → trecerea graniței nu însemna încă scăparea; se spune cu atribuire.
 ## De verificat înainte de voce
 Ungaria și refugiații din România în 1988 · pedeapsa pentru trecerea frauduloasă a frontierei · la ce oră trecea trenul 313 · dacă modelul era 1300 sau 1310 (documentul spune „autoturismul personal”).
 ## Cererea (30 dec 2026, 04:10)

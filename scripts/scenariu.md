@@ -30,7 +30,7 @@ Titlu de lucru: „Dacia care a fugit din România pe calea ferată”. Întreba
 - c04 Pe calea ferată trec doar trenuri. _șina, lună_
 - c05 Deci mașina trebuie să devină tren.
 - c06 Prima piedică: lățimea. Între șine e un metru și patruzeci și trei. _3D, cote_
-- c07 Între roțile unei Dacii, un metru și treizeci și unu. Lipsesc doisprezece centimetri. [V]
+- c07 Între roțile unei Dacii, un metru și treizeci și unu. Lipsesc doisprezece centimetri.
 - c08 Cu roțile ei, mașina ar cădea între șine. _3D: roata alunecă de pe șină_
 - c09 Așa că face rost de patru jenți. Le taie. Le modifică. Le potrivește pe șină.
 - c10 A doua piedică: zgomotul. Metalul pe metal se aude în noapte de departe.
@@ -73,6 +73,8 @@ Titlu de lucru: „Dacia care a fugit din România pe calea ferată”. Întreba
 - f07 Raportul spune doar atât: au fost luați prin surprindere. Nu l-au putut opri.
 - f08 O Dacie trece granița pe șine.
 - f09 De partea cealaltă, șina merge mai departe. E aceeași șină.
+- f10 Dar nici acolo nu ești încă scăpat. În vara aceea, sunt vreo cincisprezece mii de fugari din România în Ungaria. Presa vremii scria că un sfert erau trimiși înapoi.
+- f11 Numele lui nu apare printre cei întorși. Nici printre cei rămași. Nu apare nicăieri. [V: spunem „n-am găsit”]
 
 ## G. Raportul
 - g01 Dimineața, cineva trebuie să-i spună șefului.

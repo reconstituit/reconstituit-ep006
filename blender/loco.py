@@ -147,7 +147,7 @@ def da(M,name='060DA'):
         u=I(975,1020); usa(m,M,sh,S,*u,1.62,3.52,M['da_gri']); u=I(983,1012); plate(m,sh,S,rr(*u,2.68,3.42,.07),G,.004,M['cauciuc'],.020)
         for a,b,z0,z1 in ((587,628,2.03,3.50),(893,931,1.75,3.45),(935,970,1.75,3.45)):
             u=I(a,b); P=[sh.P(S,x,z,.002) for x,z in rr(*u,z0,z1,.05,4)]; m.tube(P+[P[0]],.007,N,6)
-        f0=q(704); steag(m,M,sh,S,min(f0,q(812)),1.66,1.55,.82)
+        pass   # fără steag: 1988
         for px in range(372,690,62): u=I(px,px+56); P=[sh.P(S,x,z,.002) for x,z in rr(*u,1.22,1.52,.02,3)]; m.tube(P+[P[0]],.006,N,5); c=sh.P(S,sum(u)/2,1.37,.0); m.cyl(c,c+Vector((0,sg*.012,0)),.03,M['steel'],12)
         # rosu sub cutie, rezervor, instalatie
         for c in (-4.17,4.17): m.box(c-2.6,c+2.6,*yy(sg,1.24,1.34),.93,1.14,M['rosu'],.01)

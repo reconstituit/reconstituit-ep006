@@ -196,7 +196,7 @@ def dacia(M,name='dacia',armat=0,sina=0,aprins=0,roti=1):
         for y in(-.60,.60): q.cyl((.7645,y,.650),(.766,y,.650),.055,e,32)
         for y in(-.57,.57): q.box(xr-.024,xr-.020,y-.12,y+.12,.578,.638,r)
         q.obj('lumini',root)
-        for y in(-.60,.60): l=D.lights.new('far_d','SPOT'); l.energy=520*aprins; l.color=(1,.84,.58); l.spot_size=.95; l.spot_blend=.9; l.shadow_soft_size=.06; o=D.objects.new('far_d',l); bpy.context.scene.collection.objects.link(o); o.parent=root; o.location=(.80,y,.650); o.rotation_euler=V((1,0,-.07)).to_track_quat('-Z','Y').to_euler()
+        for y in(-.60,.60): l=D.lights.new('far_d','SPOT'); l.energy=1700*aprins; l.color=(1,.84,.58); l.spot_size=.95; l.spot_blend=.9; l.shadow_soft_size=.06; o=D.objects.new('far_d',l); bpy.context.scene.collection.objects.link(o); o.parent=root; o.location=(.80,y,.650); o.rotation_euler=V((1,0,-.07)).to_track_quat('-Z','Y').to_euler()
     W=[]
     if roti:
         src=roata_sina(M) if sina else roata_drum(M); rr=RS if sina else RT; yy=.7525 if sina else .656

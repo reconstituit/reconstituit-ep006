@@ -1,0 +1,52 @@
+# Imaginile ep. 006 (Z-Image: `reconstituit-ep001/seturi/zimg_ep6.json`; ChatGPT: aceleași descrieri)
+- `a04_trei`: Interior of an old 1970s saloon car at night seen from the back seat, three silhouettes from behind, a man at the wheel, a woman beside him, a teenage girl at the edge of the frame, only moonlight through the windscreen, two steel rails ahead
+- `b01_raport`: Old cardboard archive folder being opened on a wooden desk by a hand, yellowed typed pages too blurred to read, one lamp
+- `b02_negru`: Macro of an old typed page, blurred unreadable lines, one line covered by a thick black censor bar, lamp light from the side
+- `b04_drum`: A worker in blue overalls seen from behind riding an old bicycle on a flat country road between maize fields at sunrise, poplars far away
+- `b05_scaun`: An empty wooden chair in front of a desk in a bare office, a desk lamp turned toward the chair, smoke in the light, nobody visible
+- `b06_lista`: A hand with a fountain pen drawing a line through a row on a handwritten list, writing blurred, office desk, daylight
+- `b07_masa`: Workers in overalls eating at a long canteen table, all from behind or in shadow, one man in the middle has stopped with the spoon halfway
+- `b08_furca`: A black bakelite telephone resting silent on an office desk by a window with dusty curtains, afternoon light, nobody
+- `b09_calendar`: A hand tearing a page from a small paper wall calendar in a kitchen, digits blurred, spring light
+- `c01_bariera`: A red and white border barrier lowered across an empty country road at night, one lamp, a border guard from behind in a 1980s uniform cap, no weapon visible
+- `c01_fasie`: A long strip of raked bare earth along a wire fence at the edge of a flat field at night, mist, searchlight beam in the distance
+- `c04_garaj`: A crude home-made garage of planks and tar paper in the yard of a small house at dusk, warm light leaking under the doors, tools leaning on the wall
+- `c04_scandura`: Close-up of a man's hands nailing a wooden plank, evening light, sawdust
+- `c08_scantei`: A man in a welding mask seen from behind cutting a steel car rim with an angle grinder in a dark plank garage, a fan of orange sparks
+- `c08_jenti`: Four bare steel car rims on a workbench in a dark garage, metal shavings, a bare bulb above
+- `c10_banda`: Close-up of greasy hands stretching a strip of black rubber around a steel rim, clamp, bulb light
+- `c12_noapte`: A searchlight on a wooden tower sweeping over a railway line in a flat field at night, mist
+- `c13_foaie`: A man's hands cutting a thick black rubber sheet with a knife on a garage floor, chalk line, bulb light
+- `c14_bancheta`: Back seat of an old 1970s saloon car, empty, a folded blanket and a small teddy bear, the lower half of the window covered from outside by black rubber, a strip of moonlight above
+- `d01_lumina`: A plank garage at night in a quiet yard, a thin line of light under the door, a cat on the fence, stars
+- `d02_strada`: A 1980s Romanian side street in summer, two old saloon cars on bricks with their hoods open, men bent over the engines seen from behind
+- `d03_raft`: Long archive shelves full of identical string-tied folders, one folder slightly pulled out, dim light
+- `d06_ceas`: An old wall clock in a dark small railway station waiting room, moonlight through the window, benches empty, digits blurred
+- `e01_poarta`: A wooden yard gate opening at dusk, headlights of an old saloon car behind it, a woman's silhouette holding the gate
+- `e02_patura`: Four modified steel wheels wrapped in an old blanket in the open boot of a car at night, torch light
+- `e04_cheie`: Extreme close-up of hands turning a wheel brace on a wheel nut in the dark, moonlight, sweat
+- `e05_cric`: A car jack lifting the sill of an old saloon car at night on a dirt road, a girl's hands holding a dim torch
+- `e05_piulita`: Three wheel nuts in an open dirty palm, a tiny torch beam, darkness around
+- `e06_sina`: Macro of a steel rail at night with drops of dew trembling on it, blurred light very far away along the track
+- `e08_liniste`: Empty railway line in a flat field at night after a train has passed, two tiny red lights far away, disturbed mist, crickets grass
+- `e10_volan`: Close-up of a man's hands letting go of a thin old steering wheel, dashboard in the dark, moonlight
+- `f04_parbriz`: View from behind a driver's shoulder through a dirty windscreen at night, steel rails running straight into darkness, dim headlights
+- `f05_graniceri`: Two 1980s border guards from behind walking along a railway embankment at night with a torch pointed at the ground, no weapons visible, mist
+- `f06_cap`: A border guard's cap and shoulders from behind, turning his head toward a railway line at night, faint warm light on his collar
+- `f07_reflector`: A big searchlight being switched on at night on a wooden platform, a gloved hand on the lever, white glare
+- `g01_receptor`: A hand lifting a black telephone receiver in a dark office before dawn, a border map blurred on the wall behind
+- `g02_umbra`: Shadow of a man in pyjamas holding a telephone receiver on wallpaper, bedside lamp, night
+- `g04_harta`: An old wall map of a border region without readable text, a finger resting on a thin railway line, lamp light
+- `g05_scrumiera`: An ashtray with a burning cigarette, a thin line of smoke perfectly still, a telephone behind it, dark office
+- `g06_servieta`: A leather briefcase on a train compartment seat, sunflower fields blurred through the window, daylight
+- `g07_stilou`: Close-up of an officer's hand signing a typed page with a fountain pen, page blurred and unreadable, dark green sleeve, lamp
+- `g09_gol`: A blank yellowed sheet of paper turned over on a desk, a hand flat beside it, side light
+- `g10_chipiuri`: Four 1980s militia peaked caps lined up on a green felt table without insignia details, window light
+- `g11_chipiu`: A hand picking up one peaked cap from a green felt table, three left, window light
+- `g12_schita`: A pencil drawing a simple sketch of a steel obstacle across a railway track on graph paper, no text, ruler, lamp
+- `h01_arhiva`: A researcher from behind walking between tall archive shelves with a folder under the arm, cold light
+- `h02_lumini`: Lights of a small village on the flat horizon at night seen across a dark field from the edge of a railway line
+- `h03_inchis`: Hands tying the string of a cardboard archive folder, dust in the light
+- `h05_geam`: A child's hand flat on a car window at night, the lower half of the glass covered by black rubber, moonlight above
+- `h06_liber`: A modern open motorway border crossing without barriers on a bright day, cars passing freely, empty booths
+- `h07_jenti`: Four rusty modified steel rims leaning against a plank wall in morning sunlight, grass growing around them

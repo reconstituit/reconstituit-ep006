@@ -7,7 +7,7 @@ def ss(t): t=max(0,min(1,t)); return t*t*(3-2*t)
 def L(a,b,t): return tuple(p+(q-p)*t for p,q in zip(a,b))
 X0=-150.
 NOP=dict(NOAPTE='1',CAMP='1',UNIC='1',LEMN='1',HAZE='.0030',CER_N='1.15',LUNA='2.3'); STUD=dict(studio='1')
-tr=lambda t,f=1:(.012*math.sin(t*23*f)+.007*math.sin(t*41*f))      # tremurul camerei montate pe mașină
+tr=lambda t,f=1:0.      # fără tremur adăugat (core/docs/adr/011)
 P={
 # trenul 313 trece, camera jos lângă linie
 "d_tren":   dict(n=150,env=NOP,tren=lambda t:-62+27*t,cam=lambda t:((9,-4.6,1.0),(-14+3*t,.2,2.1),27),blur=.5),
@@ -126,7 +126,7 @@ if __name__=='__main__':
             an=0
             if 'ecart' in S: u=S['ecart'](t); an=math.radians(7.4*u*u); y=.05*u+.656*(1-math.cos(an)); z=-.656*math.sin(an)
             car.location=((0 if ST else X0)+x,y,z); car.rotation_euler=(0,0,r)
-            if 's' in S and S['s'](1)!=S['s'](0): car.location.z+=.004*math.sin(t*17); car.rotation_euler.x=.003*math.sin(t*5.3)
+            if 's' in S and S['s'](1)!=S['s'](0): car.location.z+=0.; car.rotation_euler.x=.003*math.sin(t*5.3)
             car.rotation_euler.x+=an; cheie(car,f,'location','rotation_euler'); rr=DA.RS if sina else DA.RT
             for q in RO: q.rotation_euler.y=q['sg']*d/rr; cheie(q,f,'rotation_euler')
             if 'explod' in S:

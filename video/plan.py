@@ -11,8 +11,8 @@ T | d_langa*1.5
 b01 | b01_raport; b01_raport@sus~in*2.4
 b01b | b01_sala; g:ani38@după
 b02 | g:negru; b02_negru@așa~in
-b03 | g:oradea; h02_lumini@sat~in*2.2!fog
-b04 | b04_drum; b04_drum@în#2~in*2.4
+b03 | b04_drum~left*2.2; g:oradea@Oradea
+b04 | b04_drum~right*1.4; b04_drum@în#2~in*2.4
 b05 | g:an84; b05_scaun@se; b05_scaun@îl~in*2.6
 b06 | b06_lista; d06_ceas@Întârzi~in*2.2
 b07 | b07_masa; b07_masa@cum~in*2.4
@@ -98,7 +98,7 @@ T=re.sub(r"(?m)^([a-j]\d\d[a-z]?) \|",r"e6\1 |",T)
 S,ORDINE=dsl.citeste(T); ORDINE=[k for k in ORDINE if k not in("T","Z")]
 S["T"][0][3]["title"]=("DACIA PE ȘINE","15 iulie 1988")
 TITLU_DUPA="e6a06"; P="e6"; CAPITOLE=[P+x for x in("b01","c01","d01","e01","f01","g01","h01")]; GAP=.55; LEAD=1.0
-PAUSE={P+k:round(v*1.06,2) for k,v in dict(c06b=.9,c08b=1.0,d05b=1.1,e02b=1.0,e08b=.8,e09b=1.4,f02b=1.0,f04b=1.0,g05b=.5,g05c=2.0,g09b=1.4,g12b=1.2,a01=.8,a02=.7,a03=1.2,a04=.8,a05=1.0,a06=1.0,b02=.8,b04=.9,b07=.9,b08=1.2,b09=1.6,c02=.9,c03=.9,c05=.8,c06=1.1,c07=1.0,c09=.9,c10=1.3,c12=1.2,c13=.8,c14=1.8,d01=.8,d03=1.0,d05=.9,d06=.8,d07=1.8,e03=1.0,e05=1.2,e06=1.6,e07=3.2,e08=2.2,e10=1.0,e11=1.6,f01=1.2,f03=1.0,f05=.8,f06=1.0,f07=1.2,f08=1.1,f09=2.2,g01=.5,g02=.6,g03=.7,g04=.5,g05=.6,g08=.9,g09=1.4,g11=1.2,g13=1.8,h02=.9,h03=1.2,h04=1.0,h05=1.6,h06=.9,h07=1.0,h08=3.4).items()}
+PAUSE={P+k:round(v*1.06,2) for k,v in dict(c06b=.9,c08b=1.0,d05b=1.1,e02b=1.0,e08b=.8,e09b=1.4,f02b=1.0,f04b=1.0,g05b=.5,g05c=2.0,g09b=1.4,g12b=1.2,a01=.8,a02=.7,a03=1.2,a04=.8,a05=1.0,a06=1.0,b02=.8,b04=.9,b07=.9,b08=1.1,b09=1.6,c02=.9,c03=.9,c05=.8,c06=1.1,c07=1.0,c09=.9,c10=1.3,c12=1.2,c13=.8,c14=1.8,d01=.8,d03=1.0,d05=.9,d06=.8,d07=1.8,e03=1.0,e05=1.2,e06=1.6,e07=3.2,e08=2.2,e10=1.0,e11=1.6,f01=1.2,f03=1.0,f05=.8,f06=1.0,f07=1.2,f08=1.1,f09=2.0,g01=.5,g02=.6,g03=.7,g04=.5,g05=.6,g08=.9,g09=1.4,g11=1.2,g13=1.8,h02=.9,h03=1.2,h04=1.0,h05=1.6,h06=.9,h07=1.0,h08=3.4).items()}
 DIALOG={"e6g01","e6g02","e6g03","e6g04","e6g05","e6g05b","e6g05c"}
 def lab(k,kind,id_): return {} if k in("T","Z") or kind=="g" else {"lab":"DIALOG RECONSTITUIT" if k in DIALOG else "RECONSTITUIRE"}
 def D(k,i,**o): S[P+k][i][3].update(o)

@@ -13,7 +13,7 @@ b01b | b01_sala; g:ani38@după
 b02 | g:negru; b02_negru@așa~in
 b03 | g:oradea
 b04 | b04_drum; b04_drum@în#2~in*2.4
-b05 | b05_scaun; g:an84@îl; b05_scaun+5.0~in*2.6
+b05 | g:an84; b05_scaun@se; b05_scaun@îl~in*2.6
 b06 | b06_lista
 b07 | b07_masa; b07_masa@cum~in*2.4
 b08 | b08_furca

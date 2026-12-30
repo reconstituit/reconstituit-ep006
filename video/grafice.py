@@ -12,7 +12,7 @@ def negru(c,t,d,T):
         x=440
         while x<1440: w_=r.uniform(40,150); w_=min(w_,1460-x); rect(c,x,250+i*54,w_,15,(.20,.17,.15),.55); x+=w_+18
     k=eo(pr(t,.5,.5)); rect(c,440,250+5*54-16,720*k,50,(.03,.03,.04),1); rect(c,620,250+9*54-16,520*eo(pr(t,.9,.5)),50,(.03,.03,.04),1)
-def oradea(c,t,d,T): _bg(c,t); P=cam((21.75+.05*t/d,47.09),2300+160*t/d,.5,.5); harta(c,P,"ro",COL,1.); x,y=P(21.60,47.17); text(c,"UNGARIA",x,y,90,INK,.5,B,"c",12,False); x,y=P(21.98,46.99); text(c,"ROMÂNIA",x,y,90,INK,.6,B,"c",12,False); loc(c,P,ORA,"Oradea",t-.6); loc(c,P,BOR,"Borș",t-(at(T,"e6b03","borș,",4.)-.2),-26,-20,64,"r",ORG)
+def oradea(c,t,d,T): _bg(c,t); P=cam((21.75+.05*t/d,47.09),2300+160*t/d,.5,.5); harta(c,P,"ro",COL,1.); x,y=P(21.60,47.17); text(c,"UNGARIA",x,y,90,INK,.5,B,"c",12,False); x,y=P(21.98,46.99); text(c,"ROMÂNIA",x,y,90,INK,.6,B,"c",12,False); loc(c,P,ORA,"Oradea",t-.6); loc(c,P,BOR,"Borș",t-(at(T,"e6b03","borș,",4.)-.2),22,-22,64,"l",ORG)
 def loc(c,P,q,s,t,dx=26,dy=-16,z=64,al="l",col=INK): x,y=P(*q); pin(c,x,y,t,ORG,11); text(c,s,x+dx,y+dy,z,col,eo(t*2.5),SB,al)
 def an84(c,t,d,T): text(c,"1984",W/2,600,400,INK,eo(t/.2),B,"c",10); text(c,"AVERTIZAT",W/2,750,130,RED,eo(pr(t,.35,.25)),B,"c",10)
 def om(c,x,y,s,col,a=1.): circ(c,x,y-34*s,13*s,col,a); c.new_path(); c.arc(x,y,20*s,math.pi,0); c.line_to(x+20*s,y+26*s); c.line_to(x-20*s,y+26*s); c.close_path(); c.set_source_rgba(*col,a); c.fill()
@@ -27,7 +27,7 @@ def cota(c,x0,y0,x1,y1,s,t,dy=-22,z=88,col=ORG):
     k=eo(pr(t,0,.6)); mx=(x0+x1)/2; line(c,mx-(mx-x0)*k,y0,mx+(x1-mx)*k,y0,col,1,6); [line(c,x,y0-18,x,y0+18,col,k,6) for x in(x0,x1)]; text(c,s,mx,y0+dy,z,INK,eo(pr(t,.3,.3)),B,"c",2)
 S_=780        # px pe metru
 def _roti(c,cx,y,e,a): 
-    for q in(-1,1): x=cx+q*e/2*S_; rect(c,x-60,y-440,120,440,(.13,.13,.14),a); rect(c,x-60,y-440,120,440,(.5,.5,.5),a*.12)
+    for q in(-1,1): x=cx+q*e/2*S_; rect(c,x-60,y-440,120,440,(.33,.35,.38),a); rect(c,x-60,y-440,120,440,(.5,.5,.5),a*.12)
     rect(c,cx-e/2*S_,y-240,e*S_,26,(.45,.47,.50),a)
 def latime(c,t,d,T): _bg(c,t); e=1.435; y=760; _sine(c,W/2-e/2*S_,W/2+e/2*S_,y); cota(c,W/2-e/2*S_,560,W/2+e/2*S_,560,"1,435 m",t-.6,-30,130); text(c,"între șine",W/2,660,64,GREY,eo(pr(t,1.,.3)),MD,"c")
 def doispe(c,t,d,T): _bg(c,t); y=800; _sine(c,W/2-1.435/2*S_,W/2+1.435/2*S_,y); _roti(c,W/2,y,1.312,eo(t/.3)); x1=W/2+1.312/2*S_; x2=W/2+1.435/2*S_; rect(c,x1,240,x2-x1,560,RED,.35*eo(pr(t,.2,.3))); rect(c,W-x2,240,x2-x1,560,RED,.35*eo(pr(t,.2,.3))); text(c,"LIPSESC 12 CM",W/2,200,170,RED,eo(pr(t,.25,.25)),B,"c",5); nota(c,"1,435 − 1,312 = 0,123 m, câte 6 pe fiecare parte",t,.5)

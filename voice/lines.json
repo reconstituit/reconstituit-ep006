@@ -1,0 +1,541 @@
+[
+ {
+  "id": "e6a01",
+  "cap": "După trenul 313",
+  "cine": "N",
+  "text": "Noaptea de cincisprezece iulie, o mie nouă sute optzeci și opt. Un tren internațional pleacă spre Ungaria.",
+  "misca": "3D: trenul trece pe lângă cameră"
+ },
+ {
+  "id": "e6a02",
+  "cap": "După trenul 313",
+  "cine": "N",
+  "text": "După el, pe aceleași șine, vine altceva.",
+  "misca": "3D: două faruri mici, departe"
+ },
+ {
+  "id": "e6a03",
+  "cap": "După trenul 313",
+  "cine": "N",
+  "text": "O Dacie.",
+  "misca": "3D: farurile devin o mașină"
+ },
+ {
+  "id": "e6a04",
+  "cap": "După trenul 313",
+  "cine": "N",
+  "text": "Fără locomotivă. Fără bilet. Cu o familie înăuntru.",
+  "misca": "3D: mașina pe șine, din lateral; trei siluete din spate"
+ },
+ {
+  "id": "e6a05",
+  "cap": "După trenul 313",
+  "cine": "N",
+  "text": "În față sunt cinci kilometri de șină și o graniță păzită. Grănicerii au ordin să tragă.",
+  "misca": "3D: văzut din mașină; foișorul"
+ },
+ {
+  "id": "e6a06",
+  "cap": "După trenul 313",
+  "cine": "N",
+  "text": "Mașina asta n-ar fi trebuit să existe. Hai să vedem cum a fost făcută.",
+  "misca": "3D: Dacia se desface în piese; TITLU"
+ },
+ {
+  "id": "e6b01",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "Povestea o știm dintr-un raport al Securității. Sus, pe prima pagină, scrie: strict secret.",
+  "misca": "foaia iese din dosar"
+ },
+ {
+  "id": "e6b02",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "Numele omului e acoperit cu negru. Așa că nu-l știm nici noi.",
+  "misca": "o bandă neagră acoperă un rând"
+ },
+ {
+  "id": "e6b03",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "Știm că are patruzeci și patru de ani. E din Oradea și muncește la cooperativa din Borș, un sat lipit de graniță.",
+  "misca": "harta: Oradea, Borș, linia frontierei"
+ },
+ {
+  "id": "e6b04",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "În fiecare dimineață merge spre Ungaria. În fiecare seară se întoarce.",
+  "misca": "un muncitor din spate, pe drumul de câmp"
+ },
+ {
+  "id": "e6b05",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "Din o mie nouă sute optzeci și patru e în vizorul lor. Se vede cu oameni care vor să fugă. Îl cheamă și îl avertizează.",
+  "misca": "un scaun gol, o lampă întoarsă spre el"
+ },
+ {
+  "id": "e6b06",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "În mai optzeci și opt, îl dau jos din funcția de șef de echipă. Întârzie prea des.",
+  "misca": "un nume tăiat de pe o listă"
+ },
+ {
+  "id": "e6b07",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "El îi întreabă pe colegi, ca din întâmplare, cum ar putea cineva să iasă din țară.",
+  "misca": "muncitori la masă; unul lasă lingura jos"
+ },
+ {
+  "id": "e6b08",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "Nimeni nu dă de veste. Sau nimeni nu ascultă.",
+  "misca": "un receptor în furcă"
+ },
+ {
+  "id": "e6b09",
+  "cap": "Omul fără nume",
+  "cine": "N",
+  "text": "Pe douăzeci și opt mai, își ia concediu. Și nu pleacă nicăieri.",
+  "misca": "calendarul, foaia 28"
+ },
+ {
+  "id": "e6c01",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Granița e păzită pe drum. E păzită pe câmp.",
+  "misca": "bariera; fâșia arată"
+ },
+ {
+  "id": "e6c02",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "În anul acela, peste opt mii cinci sute de oameni încearcă să ajungă în Ungaria. Doi din trei sunt prinși.",
+  "misca": "grafic: siluete, două din trei se sting"
+ },
+ {
+  "id": "e6c03",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Pe calea ferată însă trec doar trenuri. Deci mașina trebuie să devină tren.",
+  "misca": "3D: șina goală, lună"
+ },
+ {
+  "id": "e6c04",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Sora lui are o curte, în Oradea. Acolo ridică un garaj, din ce găsește. Ei nu-i spune la ce lucrează.",
+  "misca": "scânduri bătute; o lumină sub ușă"
+ },
+ {
+  "id": "e6c05",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Prima piedică e lățimea. Între șine e un metru și patruzeci și trei și jumătate. Între roțile unei Dacii, un metru și treizeci și unu.",
+  "misca": "3D: osia pe șine, cotele"
+ },
+ {
+  "id": "e6c06",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Lipsesc doisprezece centimetri.",
+  "misca": "cota roșie: 12 cm"
+ },
+ {
+  "id": "e6c07",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Cu roțile ei, mașina ar cădea de pe șină.",
+  "misca": "3D: osia alunecă, o roată cade"
+ },
+ {
+  "id": "e6c08",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Face rost de patru jenți. Le taie și le modifică, până calcă exact pe șină.",
+  "misca": "scântei; 3D: roata de drum lângă cea de șină"
+ },
+ {
+  "id": "e6c09",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "A doua piedică e zgomotul. Noaptea, metalul pe metal se aude de departe.",
+  "misca": "3D: roata pe șină, aproape"
+ },
+ {
+  "id": "e6c10",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Pune pe fiecare jantă o bandă de cauciuc. Mașina prinde mai bine. Și tace.",
+  "misca": "banda se strânge pe jantă; efectele sonore se opresc"
+ },
+ {
+  "id": "e6c11",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "A treia: orice piatră lăsată pe linie. Montează un grilaj sub bara din față.",
+  "misca": "3D: grilajul vine la locul lui"
+ },
+ {
+  "id": "e6c12",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Mai rămâne una. Gloanțele.",
+  "misca": "liniște; un reflector"
+ },
+ {
+  "id": "e6c13",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "Lipește pe laterale foi de cauciuc. Până la jumătatea geamurilor.",
+  "misca": "3D: foile vin pe rând"
+ },
+ {
+  "id": "e6c14",
+  "cap": "Doisprezece centimetri",
+  "cine": "N",
+  "text": "În spate, urma să stea fata lui.",
+  "misca": "bancheta goală, o jumătate de geam luminată"
+ },
+ {
+  "id": "e6d01",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Lucrează patruzeci și opt de zile.",
+  "misca": "calendarul; lumina de sub ușă, zi, noapte"
+ },
+ {
+  "id": "e6d02",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Sora lui vede un garaj închis. Vecinii văd un om care repară o Dacie. Pe atunci, toți reparau câte o Dacie.",
+  "misca": "curți cu Dacii pe butuci"
+ },
+ {
+  "id": "e6d03",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Securitatea nu vede nimic. O recunoaște chiar ea, mai târziu, în raport.",
+  "misca": "dosarul închis pe raft"
+ },
+ {
+  "id": "e6d04",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Mai trebuie aflat pe unde. La doi kilometri și jumătate după gara de frontieră Episcopia Bihor, un drum uitat trece peste calea ferată.",
+  "misca": "harta: gara, trecerea, granița"
+ },
+ {
+  "id": "e6d05",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "După gară. După control. De acolo mai sunt cinci kilometri.",
+  "misca": "harta: 5 km"
+ },
+ {
+  "id": "e6d06",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Și mai trebuie aflat când. Noaptea, imediat după un tren.",
+  "misca": "ceasul; 3D: luminile din spate ale trenului"
+ },
+ {
+  "id": "e6d07",
+  "cap": "Patruzeci și opt de zile",
+  "cine": "N",
+  "text": "Fiindcă nimeni nu așteaptă două.",
+  "misca": "șina goală"
+ },
+ {
+  "id": "e6e01",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Pe cincisprezece iulie, Dacia iese din curte ca orice mașină. Pe roțile ei.",
+  "misca": "poarta se deschide"
+ },
+ {
+  "id": "e6e02",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Înăuntru sunt el, soția și fata. Și patru jenți ciudate.",
+  "misca": "siluete; jenți învelite într-o pătură"
+ },
+ {
+  "id": "e6e03",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Ajung la trecere. El stinge farurile.",
+  "misca": "3D: mașina vine pe drumul de țară; farurile se sting"
+ },
+ {
+  "id": "e6e04",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Patru roți de schimbat. Pe întuneric. Fără să scape o cheie.",
+  "misca": "mâini, cheia pe piuliță"
+ },
+ {
+  "id": "e6e05",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Una. Două.",
+  "misca": "cricul; piulița în palmă"
+ },
+ {
+  "id": "e6e06",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Apoi șina începe să cânte.",
+  "misca": "picături care tremură pe șină"
+ },
+ {
+  "id": "e6e07",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Trenul trei sute treisprezece. Trece la câțiva metri de ei.",
+  "misca": "3D: trenul, Dacia în prim-plan"
+ },
+ {
+  "id": "e6e08",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Îl lasă să se ducă.",
+  "misca": "3D: trenul se depărtează; greieri"
+ },
+ {
+  "id": "e6e09",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Raportul spune scurt: prin câteva manevre, a așezat mașina pe șine.",
+  "misca": "3D: Dacia ajunge pe linie"
+ },
+ {
+  "id": "e6e10",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Din clipa asta nu mai poate întoarce. Nu mai poate vira.",
+  "misca": "volanul, mâini care îi dau drumul"
+ },
+ {
+  "id": "e6e11",
+  "cap": "Trecerea de nivel",
+  "cine": "N",
+  "text": "Un tren n-are nevoie de volan. Nici Dacia asta.",
+  "misca": "3D: mașina pornește singură pe linie"
+ },
+ {
+  "id": "e6f01",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Cinci kilometri.",
+  "misca": "3D: văzut din mașină"
+ },
+ {
+  "id": "e6f02",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Nu știm cu ce viteză a mers. Cu patruzeci la oră, ar fi șapte minute și jumătate.",
+  "misca": "cronometru"
+ },
+ {
+  "id": "e6f03",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Șapte minute și jumătate în care nu te poți ascunde nicăieri.",
+  "misca": "3D: de sus, o lumină mică în câmp"
+ },
+ {
+  "id": "e6f04",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "În spate, trei rânduri de cauciuc. În față, doar parbrizul.",
+  "misca": "3D: roata; parbrizul"
+ },
+ {
+  "id": "e6f05",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Pe margine, grănicerii tocmai au văzut trenul trecând. Pentru ei, linia e închisă până la următorul.",
+  "misca": "grăniceri din spate, foișorul"
+ },
+ {
+  "id": "e6f06",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Atunci aud ceva. Nu e tren. Nu e căruță.",
+  "misca": "capul se întoarce, din spate"
+ },
+ {
+  "id": "e6f07",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Ordinul era întâi somația, apoi focul.",
+  "misca": "reflectorul se aprinde"
+ },
+ {
+  "id": "e6f08",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "Până să înțeleagă ce văd, n-au mai avut în ce să tragă.",
+  "misca": "3D: Dacia trece pe lângă foișor"
+ },
+ {
+  "id": "e6f09",
+  "cap": "Cinci kilometri",
+  "cine": "N",
+  "text": "O Dacie a ieșit din România pe calea ferată.",
+  "misca": "3D: trece de borna de frontieră"
+ },
+ {
+  "id": "e6g01",
+  "cap": "Raportul",
+  "cine": "T",
+  "text": "A fugit, tovarășe colonel.",
+  "misca": "telefonul de noapte, mâna pe receptor"
+ },
+ {
+  "id": "e6g02",
+  "cap": "Raportul",
+  "cine": "S",
+  "text": "Cu ce?",
+  "misca": "un al doilea receptor, umbră"
+ },
+ {
+  "id": "e6g03",
+  "cap": "Raportul",
+  "cine": "T",
+  "text": "Cu Dacia.",
+  "misca": "firul telefonului"
+ },
+ {
+  "id": "e6g04",
+  "cap": "Raportul",
+  "cine": "S",
+  "text": "Pe unde? Drumul era închis.",
+  "misca": "harta de pe perete"
+ },
+ {
+  "id": "e6g05",
+  "cap": "Raportul",
+  "cine": "T",
+  "text": "Pe calea ferată.",
+  "misca": "scrumiera; fumul se oprește"
+ },
+ {
+  "id": "e6g06",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Douăsprezece zile mai târziu, raportul ajunge la București.",
+  "misca": "servieta, trenul de zi"
+ },
+ {
+  "id": "e6g07",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Colonelul care îl semnează are o explicație. Omul ar fi avut un comportament aventurier. Și era supărat că pierduse funcția.",
+  "misca": "stiloul semnează"
+ },
+ {
+  "id": "e6g08",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "În anul dinainte, reușiseră să fugă în Ungaria două sute nouăsprezece oameni. În anul acela, aproape două mii nouă sute.",
+  "misca": "grafic: 219, 2.898"
+ },
+ {
+  "id": "e6g09",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Raportul nu întreabă de ce.",
+  "misca": "foaia se întoarce, e goală"
+ },
+ {
+  "id": "e6g10",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Vin însă pedepsele. Patru oameni de la Securitate și Miliție primesc câte cinci zile de arest.",
+  "misca": "patru chipiuri pe o masă"
+ },
+ {
+  "id": "e6g11",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Arest, dar cu îndeplinirea serviciului. Adică pedepsiți, și tot la muncă.",
+  "misca": "un chipiu ridicat de pe masă"
+ },
+ {
+  "id": "e6g12",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "În cincisprezece zile, lângă calea ferată trebuia să apară un post permanent. Iar grănicerii primesc o temă: cum oprești o mașină care vine pe șine, la orice ieșire din țară.",
+  "misca": "bariera; un creion pe o schiță"
+ },
+ {
+  "id": "e6g13",
+  "cap": "Raportul",
+  "cine": "N",
+  "text": "Toate astea, pentru o singură Dacie.",
+  "misca": "3D: Dacia întreagă"
+ },
+ {
+  "id": "e6h01",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Un cercetător de la arhivă spune că n-a mai văzut un caz la fel.",
+  "misca": "rafturi de dosare"
+ },
+ {
+  "id": "e6h02",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Nici de partea cealaltă nu erai încă scăpat. Presa vremii scria că unii fugari erau trimiși înapoi.",
+  "misca": "lumini străine la orizont"
+ },
+ {
+  "id": "e6h03",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Despre el, n-am găsit nimic. Nici că s-a întors, nici că a rămas.",
+  "misca": "dosarul se închide"
+ },
+ {
+  "id": "e6h04",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Raportul a stat ascuns treizeci și opt de ani. Numele lui e ascuns și acum.",
+  "misca": "banda neagră"
+ },
+ {
+  "id": "e6h05",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Poate fata de pe bancheta din spate se uită la filmul ăsta.",
+  "misca": "geamul pe jumătate acoperit, o mână mică"
+ },
+ {
+  "id": "e6h06",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Azi, pe lângă Borș se trece granița fără oprire.",
+  "misca": "drum deschis, mașini"
+ },
+ {
+  "id": "e6h07",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "El a avut nevoie de patruzeci și opt de zile, patru jenți și cauciuc pe geamuri.",
+  "misca": "cele patru jenți"
+ },
+ {
+  "id": "e6h08",
+  "cap": "Aceeași șină",
+  "cine": "N",
+  "text": "Și, pentru o singură noapte, o Dacie a fost cel mai liber tren din România.",
+  "misca": "3D: stopurile se pierd în noapte"
+ }
+]

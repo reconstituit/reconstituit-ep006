@@ -13,6 +13,9 @@ Sursa de bază: raportul „Strict secret” nr. 0050.053 din 27 iulie 1988, Dir
 | patru cadre de Securitate și Miliție: câte cinci zile de arest | Antena 3, Digi24 |
 | măsuri: în 15 zile, post permanent lângă trecere; sisteme de blocare studiate pentru toate ieșirile pe calea ferată | Antena 3 |
 | cazul pare unic, spune CNSAS; ce s-a întâmplat apoi cu familia: necunoscut | Digi24 |
+| înainte de concediu îi întrebase pe colegi despre ieșirea ilegală, fără să-și spună planul; Securitatea n-a aflat nimic între 28 mai și 15 iulie; „slabei activități de securitate și miliție” | G4Media (textul raportului) |
+| „prin câteva manevre” a așezat mașina pe șine; arestul de 5 zile era „cu îndeplinirea serviciului” | G4Media |
+| fugari spre Ungaria, pe țară: 1987: 219 reușite, 594 prinși; 1988: **2.898 reușite, 5.607 prinși** (66% prinși); ian.–aug. 1989: 1.700 și 5.406 | Alba24, după tabelele Securității publicate de CNSAS |
 ## Calcule proprii (se spune „am calculat”)
 - Ecartament 1.435 mm; ecartamentul roților la Dacia 1310: ~1.312 mm → ~12 cm lipsă, câte 6 pe fiecare parte. De verificat în cartea tehnică.
 - 5 km la 40 km/h = 7 minute și jumătate. Viteza reală nu e cunoscută.

@@ -89,7 +89,7 @@ h02 | h02_lumini~in*1.5!fog; h02_lumini@presa~right*2.4
 h03 | h03_inchis; h03_inchis@nici#2~in*2.6
 h04 | h03_inchis~right*2.6; h04_nume@numele
 h05 | h05_geam~in
-h06 | h06_liber
+h06 | h06_liber; h06_liber@se~in*2.6
 h07 | h07_jenti~in; d_potriv@4*0.4
 h08 | d_final*0.2; d_final+4.2*4.2
 Z | g:end2

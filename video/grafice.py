@@ -51,6 +51,10 @@ def fugari(c,t,d,T):
     _bg(c,t); q=at(T,"e6g08","aproape",5.); 
     for v,s,x,t0,col in((219,"1987",660,.6,INK),(2898,"1988",1260,q-.2,ORG)): k=eo(pr(t,t0,.8)); h_=v/2898*620*k; rect(c,x-130,860-h_,260,h_,col,1); text(c,s,x,940,84,GREY,1,SB,"c"); text(c,f"{int(v*k):,}".replace(",","."),x,830-h_,110,col,eo(pr(t,t0,.2)),B,"c")
     line(c,400,860,1520,860,INK,.6,4); nota(c,"ajunși în Ungaria, pe toată țara · tabelele Securității, publicate de CNSAS",t,1.)
+def fugari2(c,t,d,T):
+    _bg(c,t); q=.25; 
+    for v,s,x,t0,col in((219,"1987",660,-3,INK),(2898,"1988",1260,q-.2,ORG)): k=eo(pr(t,t0,.8)); h_=v/2898*620*k; rect(c,x-130,860-h_,260,h_,col,1); text(c,s,x,940,84,GREY,1,SB,"c"); text(c,f"{int(v*k):,}".replace(",","."),x,830-h_,110,col,eo(pr(t,t0,.2)),B,"c")
+    line(c,400,860,1520,860,INK,.6,4); nota(c,"ajunși în Ungaria, pe toată țara · tabelele Securității, publicate de CNSAS",t,-3)
 def arest(c,t,d,T): text(c,"5 ZILE",W/2,600,400,INK,eo(t/.2),B,"c",8); text(c,"DE AREST",W/2,760,140,ORG,eo(pr(t,.3,.25)),B,"c",10)
 def cincispe(c,t,d,T): _bg(c,t); text(c,"15 ZILE",W/2,560,380,INK,eo(t/.2),B,"c",8); text(c,"termen pentru un post permanent",W/2,700,84,ORG,eo(pr(t,.6,.3)),SB,"c",1)
 def ani38(c,t,d,T): text(c,"38",W/2,640,480,INK,eo(t/.2),B,"c",6); text(c,"DE ANI",W/2,780,110,GREY,eo(pr(t,.2,.3)),SB,"c",10)

@@ -61,13 +61,13 @@
   _liniște; un reflector_
 - `e6c13` Lipește pe laterale foi de cauciuc. Până la jumătatea geamurilor.
   _3D: foile vin pe rând_
-- `e6c14` În spate, urma să stea fata lui.
+- `e6c14` Înăuntru, urma să fie și fata lui.
   _bancheta goală, o jumătate de geam luminată_
 
 ## Patruzeci și opt de zile
 - `e6d01` Lucrează patruzeci și opt de zile.
   _calendarul; lumina de sub ușă, zi, noapte_
-- `e6d02` Sora lui vede un garaj închis. Vecinii văd un om care repară o Dacie. Pe atunci, toți reparau câte o Dacie.
+- `e6d02` Din stradă, putea fi orice om care își repară Dacia. Pe atunci, toți și-o reparau.
   _curți cu Dacii pe butuci_
 - `e6d03` Securitatea nu vede nimic. O recunoaște chiar ea, mai târziu, în raport.
   _dosarul închis pe raft_
@@ -111,15 +111,15 @@
   _cronometru_
 - `e6f03` Șapte minute și jumătate în care nu te poți ascunde nicăieri.
   _3D: de sus, o lumină mică în câmp_
-- `e6f04` În spate, trei rânduri de cauciuc. În față, doar parbrizul.
+- `e6f04` Pe laterale, cauciuc. În față, doar parbrizul.
   _3D: roata; parbrizul_
-- `e6f05` Pe margine, grănicerii tocmai au văzut trenul trecând. Pentru ei, linia e închisă până la următorul.
+- `e6f05` Pentru grăniceri, trenul a trecut deja. Până la următorul, linia ar trebui să tacă.
   _grăniceri din spate, foișorul_
-- `e6f06` Atunci aud ceva. Nu e tren. Nu e căruță.
+- `e6f06` Poate că au auzit ceva. Nu era tren. Nu era căruță.
   _capul se întoarce, din spate_
 - `e6f07` Ordinul era întâi somația, apoi focul.
   _reflectorul se aprinde_
-- `e6f08` Până să înțeleagă ce văd, n-au mai avut în ce să tragă.
+- `e6f08` Directorul de la arhivă spune că au fost luați prin surprindere. Nu l-au putut opri.
   _3D: Dacia trece pe lângă foișor_
 - `e6f09` O Dacie a ieșit din România pe calea ferată.
   _3D: trece de borna de frontieră_
@@ -153,7 +153,7 @@
   _3D: Dacia întreagă_
 
 ## Aceeași șină
-- `e6h01` Un cercetător de la arhivă spune că n-a mai văzut un caz la fel.
+- `e6h01` La arhivă, nimeni n-a mai găsit un caz la fel.
   _rafturi de dosare_
 - `e6h02` Nici de partea cealaltă nu erai încă scăpat. Presa vremii scria că unii fugari erau trimiși înapoi.
   _lumini străine la orizont_

@@ -199,7 +199,7 @@
   "id": "e6c14",
   "cap": "Doisprezece centimetri",
   "cine": "N",
-  "text": "În spate, urma să stea fata lui.",
+  "text": "Înăuntru, urma să fie și fata lui.",
   "misca": "bancheta goală, o jumătate de geam luminată"
  },
  {
@@ -213,7 +213,7 @@
   "id": "e6d02",
   "cap": "Patruzeci și opt de zile",
   "cine": "N",
-  "text": "Sora lui vede un garaj închis. Vecinii văd un om care repară o Dacie. Pe atunci, toți reparau câte o Dacie.",
+  "text": "Din stradă, putea fi orice om care își repară Dacia. Pe atunci, toți și-o reparau.",
   "misca": "curți cu Dacii pe butuci"
  },
  {
@@ -353,21 +353,21 @@
   "id": "e6f04",
   "cap": "Cinci kilometri",
   "cine": "N",
-  "text": "În spate, trei rânduri de cauciuc. În față, doar parbrizul.",
+  "text": "Pe laterale, cauciuc. În față, doar parbrizul.",
   "misca": "3D: roata; parbrizul"
  },
  {
   "id": "e6f05",
   "cap": "Cinci kilometri",
   "cine": "N",
-  "text": "Pe margine, grănicerii tocmai au văzut trenul trecând. Pentru ei, linia e închisă până la următorul.",
+  "text": "Pentru grăniceri, trenul a trecut deja. Până la următorul, linia ar trebui să tacă.",
   "misca": "grăniceri din spate, foișorul"
  },
  {
   "id": "e6f06",
   "cap": "Cinci kilometri",
   "cine": "N",
-  "text": "Atunci aud ceva. Nu e tren. Nu e căruță.",
+  "text": "Poate că au auzit ceva. Nu era tren. Nu era căruță.",
   "misca": "capul se întoarce, din spate"
  },
  {
@@ -381,7 +381,7 @@
   "id": "e6f08",
   "cap": "Cinci kilometri",
   "cine": "N",
-  "text": "Până să înțeleagă ce văd, n-au mai avut în ce să tragă.",
+  "text": "Directorul de la arhivă spune că au fost luați prin surprindere. Nu l-au putut opri.",
   "misca": "3D: Dacia trece pe lângă foișor"
  },
  {
@@ -486,7 +486,7 @@
   "id": "e6h01",
   "cap": "Aceeași șină",
   "cine": "N",
-  "text": "Un cercetător de la arhivă spune că n-a mai văzut un caz la fel.",
+  "text": "La arhivă, nimeni n-a mai găsit un caz la fel.",
   "misca": "rafturi de dosare"
  },
  {

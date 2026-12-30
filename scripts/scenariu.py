@@ -31,9 +31,9 @@ c|N|Pune pe fiecare jantă o bandă de cauciuc. Mașina prinde mai bine. Și tac
 c|N|A treia: orice piatră lăsată pe linie. Montează un grilaj sub bara din față.|3D: grilajul vine la locul lui
 c|N|Mai rămâne una. Gloanțele.|liniște; un reflector
 c|N|Lipește pe laterale foi de cauciuc. Până la jumătatea geamurilor.|3D: foile vin pe rând
-c|N|În spate, urma să stea fata lui.|bancheta goală, o jumătate de geam luminată
+c|N|Înăuntru, urma să fie și fata lui.|bancheta goală, o jumătate de geam luminată
 d|N|Lucrează patruzeci și opt de zile.|calendarul; lumina de sub ușă, zi, noapte
-d|N|Sora lui vede un garaj închis. Vecinii văd un om care repară o Dacie. Pe atunci, toți reparau câte o Dacie.|curți cu Dacii pe butuci
+d|N|Din stradă, putea fi orice om care își repară Dacia. Pe atunci, toți și-o reparau.|curți cu Dacii pe butuci
 d|N|Securitatea nu vede nimic. O recunoaște chiar ea, mai târziu, în raport.|dosarul închis pe raft
 d|N|Mai trebuie aflat pe unde. La doi kilometri și jumătate după gara de frontieră Episcopia Bihor, un drum uitat trece peste calea ferată.|harta: gara, trecerea, granița
 d|N|După gară. După control. De acolo mai sunt cinci kilometri.|harta: 5 km
@@ -53,11 +53,11 @@ e|N|Un tren n-are nevoie de volan. Nici Dacia asta.|3D: mașina pornește singur
 f|N|Cinci kilometri.|3D: văzut din mașină
 f|N|Nu știm cu ce viteză a mers. Cu patruzeci la oră, ar fi șapte minute și jumătate.|cronometru
 f|N|Șapte minute și jumătate în care nu te poți ascunde nicăieri.|3D: de sus, o lumină mică în câmp
-f|N|În spate, trei rânduri de cauciuc. În față, doar parbrizul.|3D: roata; parbrizul
-f|N|Pe margine, grănicerii tocmai au văzut trenul trecând. Pentru ei, linia e închisă până la următorul.|grăniceri din spate, foișorul
-f|N|Atunci aud ceva. Nu e tren. Nu e căruță.|capul se întoarce, din spate
+f|N|Pe laterale, cauciuc. În față, doar parbrizul.|3D: roata; parbrizul
+f|N|Pentru grăniceri, trenul a trecut deja. Până la următorul, linia ar trebui să tacă.|grăniceri din spate, foișorul
+f|N|Poate că au auzit ceva. Nu era tren. Nu era căruță.|capul se întoarce, din spate
 f|N|Ordinul era întâi somația, apoi focul.|reflectorul se aprinde
-f|N|Până să înțeleagă ce văd, n-au mai avut în ce să tragă.|3D: Dacia trece pe lângă foișor
+f|N|Directorul de la arhivă spune că au fost luați prin surprindere. Nu l-au putut opri.|3D: Dacia trece pe lângă foișor
 f|N|O Dacie a ieșit din România pe calea ferată.|3D: trece de borna de frontieră
 g|T|A fugit, tovarășe colonel.|telefonul de noapte, mâna pe receptor
 g|S|Cu ce?|un al doilea receptor, umbră
@@ -72,7 +72,7 @@ g|N|Vin însă pedepsele. Patru oameni de la Securitate și Miliție primesc câ
 g|N|Arest, dar cu îndeplinirea serviciului. Adică pedepsiți, și tot la muncă.|un chipiu ridicat de pe masă
 g|N|În cincisprezece zile, lângă calea ferată trebuia să apară un post permanent. Iar grănicerii primesc o temă: cum oprești o mașină care vine pe șine, la orice ieșire din țară.|bariera; un creion pe o schiță
 g|N|Toate astea, pentru o singură Dacie.|3D: Dacia întreagă
-h|N|Un cercetător de la arhivă spune că n-a mai văzut un caz la fel.|rafturi de dosare
+h|N|La arhivă, nimeni n-a mai găsit un caz la fel.|rafturi de dosare
 h|N|Nici de partea cealaltă nu erai încă scăpat. Presa vremii scria că unii fugari erau trimiși înapoi.|lumini străine la orizont
 h|N|Despre el, n-am găsit nimic. Nici că s-a întors, nici că a rămas.|dosarul se închide
 h|N|Raportul a stat ascuns treizeci și opt de ani. Numele lui e ascuns și acum.|banda neagră

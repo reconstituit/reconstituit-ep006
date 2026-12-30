@@ -32,6 +32,30 @@ P={
 "d_grilaj": dict(n=120,env=STUD,sina=0,armat=2,gril=lambda t:ss((t-.3)/1.6),cam=lambda t:((3.3-.35*t/4,-2.1,.62),(.7,0,.36),36),fs=8),
 "d_foi":    dict(n=150,env=STUD,sina=0,armat=1,foi=lambda t,k:ss((t-.4-k*.95)/.9),cam=lambda t:((1.9-1.1*t/5,-4.6,1.45),(-1.45,0,.72),32),fs=8),
 "d_intreg": dict(n=150,env=STUD,sine=1,sina=1,armat=1,cam=lambda t:((-.9+6.6*math.cos(math.radians(-68+9*t)),6.6*math.sin(math.radians(-68+9*t)),1.55),(-1.0,0,.60),33),fs=11),
+# ---- unghiuri noi, ca nicio scenă să nu se repete (ADR 009) ----
+"d_apare2": dict(n=150,env=NOP,s=lambda t:-58+9*t,far=1,cam=lambda t:((9,1.5,2.5),(-30+4*t,0,.5),88),fs=5.6),
+"d_titlu":  dict(n=150,env=NOP,s=lambda t:-5+8*t,far=1,cam=lambda t:((-7.0,4.6,.85),(4+6.4*t,0,.95),30),blur=.4),
+"d_banda2": dict(n=120,env=NOP,s=lambda t:11*t,far=1,lum=1,cam=lambda t:((11*t+1.75,-1.75,.26+tr(t)*.3),(11*t-.1,-.76,.24),36),blur=.35,fs=5.6),
+"d_tren2":  dict(n=150,env=NOP,tren=lambda t:-105+26*t,cam=lambda t:((22,2.9,1.5),(-30,.2,2.3),66),blur=.5),
+"d_tren_spate":dict(n=120,env=NOP,tren=lambda t:219+24*t,cam=lambda t:((-9,-2.9,1.5),(22+12*t,-.2,2.0),36),blur=.4),
+"d_tren3":  dict(n=150,env=NOP,tren=lambda t:-52+27*t,cam=lambda t:((3,5.0,.35),(-9+2.2*t,.3,2.7),22),blur=.5),
+"d_astept2":dict(n=120,env=dict(NOP,DRUM='-150'),drum=1,tren=lambda t:-20+27*t,parc=(-0.4,-8.6,math.pi/2),cam=lambda t:((2.7,-3.6,.95+.05*t),(-.8,-9.2,.75),32),blur=.45),
+"d_pe_linie2":dict(n=150,env=dict(NOP,DRUM='-150'),drum=1,s=lambda t:-1.6+3.6*ss(t/5),far=0,lum=1,cam=lambda t:((-9.5,3.6,1.5),(1.0+1.0*ss(t/5),0,.6),36)),
+"d_fata":   dict(n=150,env=NOP,s=lambda t:-10+11*t,far=.7,cam=lambda t:((-10+11*t+7.2,1.5,.62+tr(t)*.3),(-10+11*t,0,.72),40),blur=.4),
+"d_spate":  dict(n=150,env=NOP,s=lambda t:-10+11*t,far=1.2,cam=lambda t:((-10+11*t-9.6+.4*t,.9,1.15+tr(t)*.3),(-10+11*t+5,0,.7),34),blur=.4),
+"d_sofer2": dict(n=120,env=NOP,s=lambda t:-20+12*t,far=1.6,cam=lambda t:((-20+12*t-2.6,.0,2.15+tr(t)*.3),(-20+12*t+15,0,.0),24),blur=.4,fs=11),
+"d_sina_fuge":dict(n=90,env=NOP,s=lambda t:-20+12*t,far=1.6,cam=lambda t:((-20+12*t+1.15,-.25,.42+tr(t)*.25),(-20+12*t+6.5,-.72,.0),20),blur=.45,fs=8),
+"d_lateral":dict(n=90,env=NOP,s=lambda t:-16+11*t,far=1,cam=lambda t:((8,-24,2.0),(-17+11*t,0,.85),92),blur=.45),
+"d_foisor2":dict(n=120,env=NOP,s=lambda t:-26+12*t,far=1.4,foisor=1,cam=lambda t:((-1.0,8.25,7.95),(-20+11*t,0,.4),30)),
+"d_foisor3":dict(n=120,env=NOP,s=lambda t:1+11*t,far=1.4,foisor=1,cam=lambda t:((-13,-5.0,1.4),(6+7*t,1.6,2.0),28)),
+"d_final2": dict(n=150,env=NOP,s=lambda t:1+9*t,far=1.3,cam=lambda t:((-7+3*t,-.4,8.5+1.3*t),(12+9*t,0,0),34)),
+"d_final3": dict(n=150,env=NOP,s=lambda t:-22+9*t,far=1.2,cam=lambda t:((2,-30,1.0),(-4+1.5*t,0,4.2),36)),
+"d_sub":    dict(n=120,env=STUD,sine=1,sina=1,armat=0,cam=lambda t:((2.9,-.35+.25*t/4,.16),(-1.4,.05,.34),30),fs=11),
+"d_cauciuc":dict(n=90,env=STUD,sina=0,armat=0,cam=lambda t:((1.05-.25*t/3,-2.25,.42),(0,-.72,.29),58),fs=8),
+"d_aluneca":dict(n=120,env=STUD,ecart=lambda t:ss((t-1.0)/1.0),sine=1,cam=lambda t:((2.5,-2.2,.52),(0,-.42,.16),46),fs=11),
+"d_aliniere":dict(n=150,env=STUD,sine=1,sina=1,armat=1,cobor=lambda t:.60*(1-ss(t/3.4)),cam=lambda t:((1.2,-1.6,5.4),(-1.15,0,0),36),fs=11),
+"d_intreg2":dict(n=150,env=STUD,sine=1,sina=1,armat=1,cam=lambda t:((-1.1+6.4*math.cos(math.radians(122+8*t)),6.4*math.sin(math.radians(122+8*t)),2.3),(-1.1,0,.62),33),fs=11),
+"d_potriv2":dict(n=120,env=STUD,sine=1,sina=1,armat=1,cam=lambda t:((-4.9+.5*t/4,-2.5,.62),(-2.35,-.45,.30),40),fs=8),
 }
 def vagon_cal(M,n):
     from kit import Mesh; import wagon as W,loco as LO
@@ -80,6 +104,8 @@ if __name__=='__main__':
         for y,z,x,e in((-.115,3.80,7.52,3600),(.115,3.80,7.52,3600),(.86,1.92,8.05,900),(-.86,1.92,8.05,900)): q=Mesh(); q.cyl((x,y,z),(x+.012,y,z),.075,f_,20); q.obj('f',lc); spot((x+.06,y,z),(x+10,y,z-.55),e,(1,.88,.66),.42,.06,lc,.7)
         x=-8.5-13
         for k in range(8 if 'd_tren' in pn else 7): v=vagon_cal(M,f'cal{k}'); v.location.x=x; v.parent=c; x-=25.6
+        if 'spate' in pn:      # felinarele roșii de la coada trenului
+            fr_=emis('coada_r',(1,.05,.02),40); q=Mesh(); [q.cyl((-12.62,y,1.75),(-12.60,y,1.75),.07,fr_,16) for y in(-1.05,1.05)]; q.obj('coada',v); [spot((-12.7,y,1.75),(-20,y,.2),60,(1,.06,.03),1.4,.05,v) for y in(-1.05,1.05)]
         def tren(t,f): c.location.x=X0+S['tren'](t); cheie(c,f,'location')
         mis.append(tren)
     # ---- Dacia ----
@@ -109,6 +135,7 @@ if __name__=='__main__':
                 for o in car.children:
                     if o.name.startswith('ax'): b=Vector(o['b']); o.location=b+Vector((.0,math.copysign(.85,b.y)*u,.0)); cheie(o,f,'location')
         mis.append(masina)
+        if 'tren' in S and 'parc' not in S: [setattr(o,'hide_render',True) for o in car.children_recursive]      # trenul trece singur
         if S.get('lum'): spot((X0,0,0),(X0,0,-1),1,(1,1,1),.1); l=spot((1.7,-1.9,1.0),(0,-.75,.2),38,(.62,.74,1),1.1,.3,car)
         A=next((o for o in car.children if o.name.startswith('armura')),None)
         if A and('foi' in S or 'gril' in S or 'explod' in S):      # armura, ruptă în piese: fiecare vine la locul ei

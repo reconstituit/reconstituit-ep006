@@ -18,8 +18,8 @@ def an84(c,t,d,T): text(c,"1984",W/2,600,400,INK,eo(t/.2),B,"c",10); text(c,"AVE
 def om(c,x,y,s,col,a=1.): circ(c,x,y-34*s,13*s,col,a); c.new_path(); c.arc(x,y,20*s,math.pi,0); c.line_to(x+20*s,y+26*s); c.line_to(x-20*s,y+26*s); c.close_path(); c.set_source_rgba(*col,a); c.fill()
 def doi_din_trei(c,t,d,T):
     q=at(T,"e6c02","doi",3.6)
-    for i in range(3): p=eo(pr(t,q+.15+i*.3,.3)) if i<2 else 0; col=tuple(INK[j]*(1-p)+RED[j]*p for j in range(3)); om(c,W/2+(i-1)*340,560,4.2,col if i<2 else ORG,eo((t-.2-i*.15)/.3)*(1 if i==2 else 1-.35*p))
-    text(c,"8.505",W/2,250,170,INK,eo(pr(t,.8,.3))*(1-eo(pr(t,q-.2,.25))),B,"c",4); text(c,"PRINȘI: 5.607 · AJUNȘI: 2.898",W/2,860,88,INK,eo(pr(t,q+.6,.3)),SB,"c",2); nota(c,"spre Ungaria, 1988 · tabelele Securității, publicate de CNSAS",t,1.)
+    for i in range(3): p=eo(pr(t,q+i*.2,.25)) if i<2 else 0; col=tuple(INK[j]*(1-p)+RED[j]*p for j in range(3)); om(c,W/2+(i-1)*340,560,4.2,col if i<2 else ORG,eo((t-.2-i*.15)/.3)*(1 if i==2 else 1-.35*p))
+    text(c,"8.505",W/2,250,170,INK,eo(pr(t,.8,.3))*(1-eo(pr(t,q-.2,.25))),B,"c",4); text(c,"PRINȘI: 5.607 · AJUNȘI: 2.898",W/2,860,88,INK,eo(pr(t,q+.2,.3)),SB,"c",2); nota(c,"spre Ungaria, 1988 · tabelele Securității, publicate de CNSAS",t,1.)
 def _sine(c,x0,x1,y): 
     for x in(x0,x1): rect(c,x-22,y,44,26,(.72,.74,.76),1); rect(c,x-6,y+26,12,60,(.50,.40,.34),1); rect(c,x-40,y+86,80,14,(.50,.40,.34),1)
     rect(c,x0-190,y+100,x1-x0+380,50,(.34,.25,.18),1)
@@ -58,3 +58,10 @@ def fugari2(c,t,d,T):
 def arest(c,t,d,T): text(c,"5 ZILE",W/2,600,400,INK,eo(t/.2),B,"c",8); text(c,"DE AREST",W/2,760,140,ORG,eo(pr(t,.3,.25)),B,"c",10)
 def cincispe(c,t,d,T): _bg(c,t); text(c,"15 ZILE",W/2,560,380,INK,eo(t/.2),B,"c",8); text(c,"termen pentru un post permanent",W/2,700,84,ORG,eo(pr(t,.6,.3)),SB,"c",1)
 def ani38(c,t,d,T): text(c,"38",W/2,640,480,INK,eo(t/.2),B,"c",6); text(c,"DE ANI",W/2,780,110,GREY,eo(pr(t,.2,.3)),SB,"c",10)
+
+def liber(c,t,d,T):
+    k=eo(pr(t,.15,.5)); x=W/2; line(c,260,640,W-260,640,(.55,.57,.6),k,10)
+    for i in range(6): y=330+i*70; o=eo(pr(t,.75,.6)); line(c,x,y,x,y+40,ORG,k*(1-.75*o),8)
+    text(c,"ROMÂNIA",560,540,96,INK,k*.8,B,"c",8); text(c,"UNGARIA",W-560,540,96,INK,k*.8,B,"c",8)
+    u=pr(t,.3,max(1.6,d-.5)); u=u*u*(3-2*u); px=300+(W-600)*u; line(c,300,640,px,640,ORG,1,10); circ(c,px,640,24,ORG,1)
+    text(c,"FĂRĂ OPRIRE",x,860,150,INK,eo(pr(t,.9,.35)),B,"c",6)

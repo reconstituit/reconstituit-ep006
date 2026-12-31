@@ -19,10 +19,10 @@ b07 | b07_masa; r6_soapte@cum
 b08 | b08_furca
 b09 | b09_calendar; r6_unelte@și
 c01 | c01_bariera; c01_fasie@pe#2!fog
-c02 | r6_sarma; g:doi_din_trei@8500; f05_graniceri@sunt~in*2.2!fog
+c02 | r6_sarma; g:doi_din_trei@8500; f05_graniceri@sunt+0.6~in*2.2!fog
 c03 | d_final*3.0; d_sub@deci
 c04 | c04_scandura; c04_garaj@din~in; r6_scanduri+5.2
-c05 | d_potriv*0.2; g:latime@Între; d_ecart@între#2*0.2
+c05 | d_potriv*0.2; g:latime@Între; d_ecart@între#2*0.9
 c06 | g:doispe
 c06b | c06_margine; d_cauciuc@Dacia
 c07 | d_aluneca
@@ -43,7 +43,7 @@ d05b | r6_peron; d_tren2@Dacă#2
 d06 | r6_ceas_gara; d_tren_spate@imediat
 d07 | e08_liniste~in!fog
 e01 | e01_poarta; r6_garaj_gol@pe#2
-e02 | e02_patura; r6_jenti_ascunse@ciudate
+e02 | e02_patura; r6_patru_jenti@ciudate~in
 e02b | e02_fata
 e03 | d_drum*0.2
 e04 | e04_cheie; e05_cric@fără
@@ -89,7 +89,7 @@ h02 | r6_politie_hu; r6_ziar@presa
 h03 | h03_inchis; r6_casa@nici#2
 h04 | r6_sertar; h04_nume@numele
 h05 | h05_geam~in
-h06 | h06_liber; r6_granita_libera@se
+h06 | h06_liber; g:liber@se
 h07 | h07_jenti~in; d_potriv2@4
 h08 | d_final2; d_final3+4.2
 Z | g:end2
@@ -103,7 +103,7 @@ DIALOG={"e6g01","e6g02","e6g03","e6g04","e6g05","e6g05b","e6g05c"}
 def lab(k,kind,id_): return {} if k in("T","Z") or kind=="g" else {"lab":"DIALOG RECONSTITUIT" if k in DIALOG else "RECONSTITUIRE"}
 def D(k,i,**o): S[P+k][i][3].update(o)
 D("a01",0,date="15 IULIE 1988 · SPRE UNGARIA"); D("b09",0,date="28 MAI 1988"); D("e01",0,date="15 IULIE 1988"); D("g06",0,date="27 IULIE 1988"); D("h06",0,date="2026")
-BG=dict(negru="",oradea="",an84="b05_scaun",doi_din_trei="c01_fasie",latime="",doispe="",gloante="c12_noapte",zile48="d01_lumina",slaba="d03_raft",schema1="",schema2="",schema3="",viteza="",aventurier="g07_stilou",fugari="",fugari2="",arest="g10_chipiuri",cincispe="",ani38="b01_sala",end2="h07_jenti")
+BG=dict(liber="h06_liber",negru="",oradea="",an84="b05_scaun",doi_din_trei="c01_fasie",latime="",doispe="",gloante="c12_noapte",zile48="d01_lumina",slaba="d03_raft",schema1="",schema2="",schema3="",viteza="",aventurier="g07_stilou",fugari="",fugari2="",arest="g10_chipiuri",cincispe="",ani38="b01_sala",end2="h07_jenti")
 A=lambda k:P+k
 MUZICA=[("heist",A("a01"),-.2,"T",4.4,.05,3.,1),("vault_run",A("c03"),-.2,A("c08"),3.0,1.5,2.5,0),("memory_piano",A("c13"),0,A("c14"),2.6,2.,3.,-1),("heist",A("d04"),-.2,A("d07"),1.6,1.,2.,0),("vault_run",A("e02"),-.2,A("e05"),1.0,1.,.8,0),("heist",A("e09"),-.2,A("f05"),1.4,.8,2.,1),("vault_run",A("f07"),-.1,A("f09"),2.4,.3,2.6,1),("memory_piano",A("h03"),0,"END",0,2.5,4.5,0)]
 LOVITURI=[((A("a03"),.1),.30),(("T",.45),.34),((A("c06"),.1),.28),((A("c12"),.8),.28),((A("e10"),.1),.26),((A("f09"),.2),.32),((A("g05c"),.3),.26)]

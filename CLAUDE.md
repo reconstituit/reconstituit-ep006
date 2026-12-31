@@ -5,3 +5,5 @@ Omul nu are nume: arhiva l-a ascuns. Nu îl căutăm, nu îl numim, nu îi dăm 
 **4K (30 dec, 12:00):** Release `ep006-4k-1`, 8:05, verificat pe cadre și sunet. Pachetul: `episodes/publish/`, miniaturi `thumbnails/`. Nepublicat; publicarea o decide proprietarul.
 
 **31 dec, 10:20:** montaj nou, nimic repetat. Randare finală `ep006-4k-3`, în lucru (`ep006-4k-2` are un chip la 1:21, regula „fără chip”).
+
+**31 dec, 11:15:** final `ep006-4k-3`, verificat. Neurcat; titlul, miniatura și urcarea: proprietarul.

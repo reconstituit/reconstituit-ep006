@@ -3,95 +3,95 @@ import dsl,re
 T="""
 a01 | d05_gara~in*2.2; d_tren@Un*0.4
 a02 | d_apare*0.2
-a03 | d_apare*2.6
+a03 | d_apare2
 a04 | d_langa*0.4; a04_trei@cu~in
 a05 | d_sofer*0.3; d_foisor@grănicerii*0.2
 a06 | d_intreg*0.5; d_piese@hai*0.8
-T | d_langa*1.5
-b01 | b01_raport; b01_raport@sus~in*2.4
+T | d_titlu
+b01 | b01_raport; r6_stampila@sus
 b01b | b01_sala; g:ani38@după
 b02 | g:negru; b02_negru@așa~in
 b03 | b04_drum~left*2.2; g:oradea@Oradea
-b04 | b04_drum~right*1.4; b04_drum@în#2~in*2.4
-b05 | g:an84; b05_scaun@se; b05_scaun@îl~in*2.6
+b04 | r6_navetisti; r6_apus@în#2
+b05 | g:an84; b05_scaun@se; r6_avertisment@îl
 b06 | b06_lista; d06_ceas@Întârzi~in*2.2
-b07 | b07_masa; b07_masa@cum~in*2.4
+b07 | b07_masa; r6_soapte@cum
 b08 | b08_furca
-b09 | b09_calendar; b09_calendar@și~in*2.4
+b09 | b09_calendar; r6_unelte@și
 c01 | c01_bariera; c01_fasie@pe#2!fog
-c02 | c01_fasie~left*2.2!fog; g:doi_din_trei@8500; f05_graniceri@sunt~in*2.2!fog
-c03 | d_final*3.0; d_piese@deci*0.05
-c04 | c04_scandura; c04_garaj@din~in; c04_garaj+5.2~left*2.4
+c02 | r6_sarma; g:doi_din_trei@8500; f05_graniceri@sunt~in*2.2!fog
+c03 | d_final*3.0; d_sub@deci
+c04 | c04_scandura; c04_garaj@din~in; r6_scanduri+5.2
 c05 | d_potriv*0.2; g:latime@Între; d_ecart@între#2*0.2
 c06 | g:doispe
-c06b | c06_margine; d_piese@Dacia*1.0
-c07 | d_ecart*1.8
+c06b | c06_margine; d_cauciuc@Dacia
+c07 | d_aluneca
 c08 | c08_scantei; d_jante@până*0.3
 c08b | d03_raft~right*2.4; c08_masuri@Le
 c09 | e06_sina~left*2.2; d_roata@metalul*0.3
-c10 | c10_banda; d_roata@prinde*2.0
+c10 | c10_banda; d_banda2@prinde
 c11 | c12_noapte~in!fog; d_grilaj@montează*0.1
 c12 | g:gloante
 c13 | c13_foaie; d_foi@până*0.4
 c14 | c14_bancheta~in!dust
 d01 | g:zile48; d01_lumina@de
-d02 | d02_strada; d02_strada@pe~right*2.4
-d03 | d03_raft~in*1.5!dust; g:slaba@o
+d02 | d02_strada; r6_capote@pe
+d03 | r6_supraveghetor; g:slaba@o
 d04 | g04_harta~in*2.2; g:schema1@La; g:schema2@un
 d05 | g:schema3
-d05b | d05_gara~out*1.5; d_tren@Dacă#2*2.0
-d06 | d06_ceas~in*1.5; d_tren@imediat*3.0
+d05b | r6_peron; d_tren2@Dacă#2
+d06 | r6_ceas_gara; d_tren_spate@imediat
 d07 | e08_liniste~in!fog
-e01 | e01_poarta; e01_poarta@pe#2~in*2.4
-e02 | e02_patura; e02_patura@ciudate~in*2.6
+e01 | e01_poarta; r6_garaj_gol@pe#2
+e02 | e02_patura; r6_jenti_ascunse@ciudate
 e02b | e02_fata
 e03 | d_drum*0.2
 e04 | e04_cheie; e05_cric@fără
 e05 | e05_piulita
-e06 | e06_sina~in*1.5
-e07 | d_astept*0.4; d_tren@câțiva*0.5
-e08 | d_astept*3.4; e08_liniste+1.4~right*2.6!fog
-e08b | e08_sina; d_ecart@așezată*0.5
+e06 | r6_ureche
+e07 | d_astept*0.4; d_tren3@câțiva
+e08 | d_astept2; r6_terasament+1.4
+e08b | e08_sina; d_aliniere@așezată
 e09 | d_pe_linie*0.1
-e09b | e09_pietre; e02_fata@cu~in*2.4
-e10 | d_pe_linie*3.2; e10_volan@nu#2
-e11 | d_langa*0.05; d_langa@dacia*3.0
-f01 | d_sofer*1.6
-f02 | d_roata*0.4; g:viteza@Cu#2
+e09b | e09_pietre; r6_fata_geam@cu
+e10 | d_pe_linie2; e10_volan@nu#2
+e11 | d_fata; d_spate@dacia
+f01 | d_sofer2
+f02 | d_sina_fuge; g:viteza@Cu#2
 f02b | f02_radio
 f03 | d_sus*0.3
-f04 | d_roata*0.6; f04_parbriz@în
+f04 | d_lateral; f04_parbriz@în
 f04b | f04_contact; h02_lumini@pe~left*2.4!fog
-f05 | f05_graniceri~right*1.5!fog; e06_sina@linia~right*2.4
-f06 | f06_cap; f06_cap@nu#2~in*2.6
+f05 | r6_tigara; r6_sina_roua@linia
+f06 | f06_cap; r6_lanterna@nu#2
 f07 | f07_reflector
-f08 | d_foisor*1.2; d_foisor@nu*3.4
+f08 | d_foisor2; d_foisor3@nu
 f09 | d_granita*0.4
 g01 | g01_receptor
 g02 | g02_umbra
-g03 | g01_receptor~in*2.8
-g04 | g04_harta~left*1.5
+g03 | r6_soapta_tel
+g04 | r6_deget_harta
 g05 | g05_scrumiera~in
 g05b | g05_sef
 g05c | g05_ofiter
 g06 | g06_servieta
-g07 | g07_stilou; g:aventurier@omul; g07_stilou@și~in*2.6
-g08 | c12_noapte~in*2.2!fog; g:fugari@reușiseră; g:fugari2@aproape
+g07 | g07_stilou; g:aventurier@omul; r6_colonel@și
+g08 | r6_fug; g:fugari@reușiseră; g:fugari2@aproape
 g09 | g09_gol~in!dust
-g09b | g09_coada; g09_coada@la#2~in*2.6
+g09b | g09_coada; r6_sticle@la#2
 g10 | g10_chipiuri; g:arest@câte
-g11 | g11_chipiu; g11_chipiu@adică~in*2.6
-g12 | g:cincispe; g12_schita@iar; c01_bariera@la~in*2.6
+g11 | g11_chipiu; r6_munca@adică
+g12 | g:cincispe; g12_schita@iar; r6_bariera@la
 g12b | g12_cale
-g13 | d_intreg*2.0
+g13 | d_intreg2
 h01 | h01_arhiva
-h02 | h02_lumini~in*1.5!fog; h02_lumini@presa~right*2.4
-h03 | h03_inchis; h03_inchis@nici#2~in*2.6
-h04 | h03_inchis~right*2.6; h04_nume@numele
+h02 | r6_politie_hu; r6_ziar@presa
+h03 | h03_inchis; r6_casa@nici#2
+h04 | r6_sertar; h04_nume@numele
 h05 | h05_geam~in
-h06 | h06_liber; h06_liber@se~in*2.6
-h07 | h07_jenti~in; d_potriv@4*0.4
-h08 | d_final*0.2; d_final+4.2*4.2
+h06 | h06_liber; r6_granita_libera@se
+h07 | h07_jenti~in; d_potriv2@4
+h08 | d_final2; d_final3+4.2
 Z | g:end2
 """
 T=re.sub(r"(?m)^([a-j]\d\d[a-z]?) \|",r"e6\1 |",T)

@@ -7,3 +7,5 @@ Omul nu are nume: arhiva l-a ascuns. Nu îl căutăm, nu îl numim, nu îi dăm 
 **31 dec, 10:20:** montaj nou, nimic repetat. Randare finală `ep006-4k-3`, în lucru (`ep006-4k-2` are un chip la 1:21, regula „fără chip”).
 
 **31 dec, 11:15:** final `ep006-4k-3`, verificat. Neurcat; titlul, miniatura și urcarea: proprietarul.
+
+**31 dec, 14:35:** final `ep006-4k-4` (8:05, −14 LUFS), verificat: trenul de la 0:05 trece singur, Dacia vine după el. Acesta se urcă; `4k-3` e vechi.

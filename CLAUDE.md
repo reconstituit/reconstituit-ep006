@@ -14,3 +14,4 @@ Omul nu are nume: arhiva l-a ascuns. Nu îl căutăm, nu îl numim, nu îi dăm 
 **1 ian 2027, 11:05 (proprietarul):** miniatură nouă cerută după poza de Instagram: `thumbnails/ep006_5_sina.jpg` (`make_sina.py`). Nu se pune pe YouTube până nu o aprobă.
 **11:13 (proprietarul):** trenul părea că plutește → imagine nouă, locomotiva pe aceeași șină (`src/sina_lat3.jpg`). Regulă: la orice tren se văd roțile pe șină, fără ceață la contact. Așteaptă aprobarea lui.
 **1 ian, 12:05 (proprietarul, 12:04: „pui doar thumbnailul, nu îl faci încă public”):** `ep006_5_sina.jpg` pusă pe `wV1s7MRznMQ`, verificată după reîncărcare. Filmul rămâne unlisted.
+**1 ian 2027, 14:43: PUBLIC** (proprietarul, 14:42).

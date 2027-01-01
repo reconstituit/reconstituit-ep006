@@ -15,3 +15,5 @@ Omul nu are nume: arhiva l-a ascuns. Nu îl căutăm, nu îl numim, nu îi dăm 
 **11:13 (proprietarul):** trenul părea că plutește → imagine nouă, locomotiva pe aceeași șină (`src/sina_lat3.jpg`). Regulă: la orice tren se văd roțile pe șină, fără ceață la contact. Așteaptă aprobarea lui.
 **1 ian, 12:05 (proprietarul, 12:04: „pui doar thumbnailul, nu îl faci încă public”):** `ep006_5_sina.jpg` pusă pe `wV1s7MRznMQ`, verificată după reîncărcare. Filmul rămâne unlisted.
 **1 ian 2027, 14:43: PUBLIC** (proprietarul, 14:42).
+
+**1 ian 2027, 16:33–16:39 (proprietarul):** CTR 3,3% la doar 30 de afișări; cere miniatură nouă: Dacia în SPATELE trenului, text-strigăt ca „N-AU PLĂTIT!”, grănicer comunist, murdar, jerpelit; titlu propus de el: „Au fugit pe șină”. Variante: `thumbnails/ep006_6_nu_e_tren.jpg` (recomandată), `_7`, `_8` (`make_dupa.py`). Nepuse până nu alege.

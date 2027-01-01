@@ -11,3 +11,4 @@ Omul nu are nume: arhiva l-a ascuns. Nu îl căutăm, nu îl numim, nu îi dăm 
 **31 dec, 14:35:** final `ep006-4k-4` (8:05, −14 LUFS), verificat: trenul de la 0:05 trece singur, Dacia vine după el. Acesta se urcă; `4k-3` e vechi.
 
 **31 dec, 18:42: URCAT, unlisted (proprietarul, 18:05: „Da”):** `wV1s7MRznMQ` (https://youtu.be/wV1s7MRznMQ), `ep006-4k-4`, titlul „Au fugit din România comunistă”, miniatura „CU DACIA PE CALEA FERATĂ” (`ep006_4_cu_dacia`), descriere cu capitole, 15 etichete, subtitrare RO, ecran de final 7:56 (abonare + ep. 002), AI use = Yes.
+**1 ian 2027, 11:05 (proprietarul):** miniatură nouă cerută după poza de Instagram: `thumbnails/ep006_5_sina.jpg` (`make_sina.py`). Nu se pune pe YouTube până nu o aprobă.
